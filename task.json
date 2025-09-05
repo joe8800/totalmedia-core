@@ -1,0 +1,53 @@
+{
+    "taskName": "core02",
+    "autoStart": 1,
+    "input": {
+        "uri": "/mnt/data/remote/34Test/jchen/0000118-49-5811-09-5113-50-5416-02-2709-41-18.ts"
+    },
+    "outputGroups":[{
+         "container": "MP4",
+         "outputUri": "/mnt/data/remote/34Test/jchen/output.mp4",         
+         "streams":[{
+              "videoEncoder":{
+                  "codec": "h264",
+                  "width": 1920,
+                  "height": 1080,
+                  "frameRate": 29.97,
+                  "aspectRatio": "16:9",
+                  "bitrate": 1000,
+                  "rateControl": "CBR",
+                  "presetParams": 1,
+                  "preprocess": {
+                      "deinterlace": 1,
+                      "deblock": 1,
+                      "denoise": 1,
+                      "sharpen": 1,
+                      "antiAlias": 1,
+                      "bright": 1,
+                      "contrast": 1,
+                      "saturation": 1,
+                      "hue": 1,
+                      "delight": 1                   
+                  },
+                  "aiEnhance": {
+                      "deblock": 0,
+                      "denoise": 0,
+                      "delight": 0,
+                      "superResolution": 0,
+                      "frameRateUpscaling": 0,
+                      "oldFilmRepair":0,
+                      "dehaze": 0
+                 }
+              },
+              "audioEncoders":[{
+                  "codec": "PCM",
+                  "channel": 2,
+                  "bitrate": 64000,
+                  "samplerate": 48000,
+                  "channelprocessing": "None",
+                  "denoise": 0
+              }]
+         }
+         ]
+    }]
+}
